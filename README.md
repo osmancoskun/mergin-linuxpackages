@@ -38,8 +38,8 @@ EY9ytv/NjjfOZ+7MB3JCDeStM/GnA8L0L2IQqkf1O98tg11MmfP6BGtpNg==
 
 | Package | Version | Fedora |
 | --- | --- | --- |
-| genesis | 0.1.5-1.fc43 | 43 |
-| genesis | 0.1.5-1.fc44 | 44 |
+| genesis | 0.1.6-1.fc43 | 43 |
+| genesis | 0.1.6-1.fc44 | 44 |
 | sylva | 0.1.1-1.fc44 | 44 |
 | sylvad | 0.1.1-1.fc44 | 44 |
-| genesis | 0.1.5-1.fc45 | 45 |
+| genesis | 0.1.6-1.fc45 | 45 |
